@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="./images/Logo.jpg">
+  <title>Games Hub</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#0f0f16] text-white font-sans">
+
+    <!-- Navbar -->
+  <header class="flex items-center justify-between px-6 py-4 bg-[#1f1f1f] border-b border-gray-800">
+    <a href="index.html">
+  <img src="./images/image.png" alt="Logo do site" class="w-16 sm:w-20 md:w-32 h-auto rounded-full shadow-lg">
+    </a>
+    <nav class="hidden md:flex gap-6 text-gray-300">
+      <a href="index.html" class="hover:text-orange-500">Home</a>
+      <a href="#" class="hover:text-orange-500">Jogos</a>
+      <a href="#" class="hover:text-orange-500">Sobre</a>
+      <a href="#" class="hover:text-orange-500">Contato</a>
+    </nav>
+  </header>
+
+<!-- Banner Inicial Genérico -->
+<section class="relative w-full h-[500px] md:h-[600px] bg-gray-900 overflow-hidden rounded-xl flex items-center justify-center">
+  <!-- Fundo com efeito -->
+  <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-r from-[#0f0f16] via-[#1a1a26] to-[#0f0f16] opacity-90"></div>
+
+  <!-- Conteúdo central -->
+  <div class="relative text-center px-6 md:px-20 text-white">
+    <h1 class="text-4xl md:text-6xl font-bold mb-4 text-yellow-400">Bem-vindo ao InfoGames</h1>
+    <p class="text-gray-300 text-lg md:text-xl mb-6 max-w-2xl mx-auto">
+      Descubra informações detalhadas sobre seus jogos favoritos, dicas, análises e novidades do mundo gamer.
+    </p>
+    <a href="#cards" class="px-6 py-3 bg-yellow-400 text-black rounded-xl font-semibold hover:bg-yellow-500 transition-colors">Explorar</a>
+  </div>
+</section>
+
+  
+
+  <!-- Seção de Cards de Jogos -->
+  <section class="px-6 py-10">
+    <h3 class="text-2xl font-bold mb-6 text-white">Jogos em Destaque</h3>
+    <div class="grid gap-6 md:grid-cols-3">
+
+      <!-- Card 1 -->
+      <div class="bg-gray-900 p-4 rounded-xl shadow-lg h-80 flex flex-col justify-between hover:scale-105 hover:shadow-2xl transition-transform duration-300">
+        <img src="https://image.api.playstation.com/vulcan/ap/rnd/202305/2308/06b354c8015b3c71e54f43aa883aab4641285d4a91734681.png" 
+             alt="Lies of P" class="w-full h-48 object-cover rounded-lg mb-3">
+        <h4 class="font-semibold text-lg text-orange-500">Lies of P</h4>
+        <a href="liesOfP.html" class="text-gray-400 text-sm hover:text-white">Mais Informações</a>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-gray-900 p-4 rounded-xl shadow-lg h-80 flex flex-col justify-between hover:scale-105 hover:shadow-2xl transition-transform duration-300">
+        <img src="https://cdn.awsli.com.br/800x800/229/229111/produto/346762626/1-tgg1vtswva.png" 
+             alt="Hollow Knight" class="w-full h-48 object-cover rounded-lg mb-3">
+        <h4 class="font-semibold text-lg text-orange-500">Hollow Knight</h4>
+        <a href="hollow.html" class="text-gray-400 text-sm hover:text-white">Mais Informações</a>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-gray-900 p-4 rounded-xl shadow-lg h-80 flex flex-col justify-between hover:scale-105 hover:shadow-2xl transition-transform duration-300">
+        <img src="https://howlongtobeat.com/games/10035_The_Legend_of_Zelda_Ocarina_of_Time.png" 
+             alt="Zelda Ocarina of Time" class="w-full h-48 object-cover rounded-lg mb-3">
+        <h4 class="font-semibold text-lg text-orange-500">The Legend of Zelda: Ocarina of Time</h4>
+        <a href="zeldinha.html" class="text-gray-400 text-sm hover:text-white">Mais Informações</a>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="bg-gray-900 p-4 rounded-xl shadow-lg h-80 flex flex-col justify-between hover:scale-105 hover:shadow-2xl transition-transform duration-300">
+        <img src="https://m.media-amazon.com/images/I/B1hWJ5KN6OL._SX412_QL65_FMwebp_.png" 
+             alt="Hollow Knight Silksong" class="w-full h-48 object-cover rounded-lg mb-3">
+        <h4 class="font-semibold text-lg text-orange-500">Hollow Knight: Silksong</h4>
+        <p class="text-gray-400 text-sm">Mais Informações</p>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="bg-gray-900 p-4 rounded-xl shadow-lg h-80 flex flex-col justify-between hover:scale-105 hover:shadow-2xl transition-transform duration-300">
+        <img src="https://cdn.awsli.com.br/800x800/53/53761/produto/29815822/4677d91514.jpg" 
+             alt="Spider-Man" class="w-full h-48 object-cover rounded-lg mb-3">
+        <h4 class="font-semibold text-lg text-orange-500">Marvel's Spider-Man</h4>
+        <p class="text-gray-400 text-sm">Mais Informações</p>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="bg-gray-900 p-4 rounded-xl shadow-lg h-80 flex flex-col justify-between hover:scale-105 hover:shadow-2xl transition-transform duration-300">
+        <img src="https://m.media-amazon.com/images/M/MV5BMjUxNWZhMjEtM2MyZS00NjZmLWJjZWUtYTNhYTQ0ZjUzMjQyXkEyXkFqcGc@._V1_.jpg" 
+             alt="Sally Face" class="w-full h-48 object-cover rounded-lg mb-3">
+        <h4 class="font-semibold text-lg text-orange-500">Sally Face</h4>
+        <p class="text-gray-400 text-sm">Mais Informações</p>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="bg-gray-900 p-4 rounded-xl shadow-lg h-80 flex flex-col justify-between hover:scale-105 hover:shadow-2xl transition-transform duration-300">
+        <img src="https://image.api.playstation.com/vulcan/ap/rnd/202211/0711/kh4MUIuMmHlktOHar3lVl6rY.png" 
+             alt="The Witcher 3" class="w-full h-48 object-cover rounded-lg mb-3">
+        <h4 class="font-semibold text-lg text-orange-500">The Witcher 3</h4>
+        <p class="text-gray-400 text-sm">Mais Informações</p>
+      </div>
+
+      <!-- Card 8 -->
+      <div class="bg-gray-900 p-4 rounded-xl shadow-lg h-80 flex flex-col justify-between hover:scale-105 hover:shadow-2xl transition-transform duration-300">
+        <img src="https://seekkey.store/wp-content/uploads/2025/03/1000073058.png" 
+             alt="Dark Souls III" class="w-full h-48 object-cover rounded-lg mb-3">
+        <h4 class="font-semibold text-lg text-orange-500">Dark Souls III</h4>
+        <p class="text-gray-400 text-sm">Mais Informações</p>
+      </div>
+
+      <!-- Card 9 -->
+      <div class="bg-gray-900 p-4 rounded-xl shadow-lg h-80 flex flex-col justify-between hover:scale-105 hover:shadow-2xl transition-transform duration-300">
+        <img src="https://m.media-amazon.com/images/M/MV5BZGQxMjYyOTUtNjYyMC00NzdmLWI4YmYtMDhiODU3Njc5ZDJkXkEyXkFqcGc@._V1_QL75_UX190_CR0,2,190,281_.jpg" 
+             alt="Elden Ring" class="w-full h-48 object-cover rounded-lg mb-3">
+        <h4 class="font-semibold text-lg text-orange-500">Elden Ring</h4>
+        <p class="text-gray-400 text-sm">Mais Informações</p>
+      </div>
+
+      <!-- Card 10 -->
+      <div class="bg-gray-900 p-4 rounded-xl shadow-lg h-80 flex flex-col justify-between hover:scale-105 hover:shadow-2xl transition-transform duration-300">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5TULM-mg1EwcktJ4KglQnx1DsDJ1eV-U_5w&s" 
+             alt="Deltarune" class="w-full h-48 object-cover rounded-lg mb-3">
+        <h4 class="font-semibold text-lg text-orange-500">Deltarune</h4>
+        <p class="text-gray-400 text-sm">Mais Informações</p>
+      </div>
+
+      <!-- Card 11 -->
+      <div class="bg-gray-900 p-4 rounded-xl shadow-lg h-80 flex flex-col justify-between hover:scale-105 hover:shadow-2xl transition-transform duration-300">
+        <img src="https://upload.wikimedia.org/wikipedia/en/9/9f/Portal_standalonebox.jpg" 
+             alt="Portal" class="w-full h-48 object-cover rounded-lg mb-3">
+        <h4 class="font-semibold text-lg text-orange-500">Portal</h4>
+        <p class="text-gray-400 text-sm">Mais Informações</p>
+      </div>
+
+      <!-- Card 12 -->
+      <div class="bg-gray-900 p-4 rounded-xl shadow-lg h-80 flex flex-col justify-between hover:scale-105 hover:shadow-2xl transition-transform duration-300">
+        <img src="https://e.snmc.io/lk/f/x/953a27102e297c2f8138f41b4d6713de/11687943" 
+             alt="Mouthwashing" class="w-full h-48 object-cover rounded-lg mb-3">
+        <h4 class="font-semibold text-lg text-orange-500">Mouthwashing</h4>
+        <p class="text-gray-400 text-sm">Sice Heligray</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="px-6 py-6 mt-10 border-t border-gray-800 text-gray-400 text-sm text-center">
+    © 2025 Games Hub. Todos os direitos reservados.
+  </footer>
+
+</body>
+</html>
